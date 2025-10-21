@@ -1,0 +1,29 @@
+{
+  "name": "num-helper",
+  "version": "1.0.0",
+  "description": "Mini librería con funciones matemáticas básicas y útiles para cálculos comunes.",
+  "main": "src/index.js",
+  "type": "module",
+  "keywords": [
+    "math",
+    "numbers",
+    "helper",
+    "utils",
+    "javascript",
+    "library",
+    "npm"
+  ],
+  "author": "Antonio Castor",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/antoniokazthor12345/num-helper.git"
+  },
+  "bugs": {
+    "url": "https://github.com/antoniokazthor12345/num-helper/issues"
+  },
+  "homepage": "https://github.com/antoniokazthor12345/num-helper#readme",
+  "scripts": {
+    "test": "node test.js"
+  }
+}
